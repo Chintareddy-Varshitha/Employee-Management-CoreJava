@@ -1,6 +1,6 @@
 # Employee-Management-CoreJava
 
-This repository contains a Core Java Employee Management System (console application) created for resume/projects.
+This repository contains a Core Java Employee Management System.
 
 ## About
 A simple CRUD console application that uses JDBC to connect to MySQL. It supports:
